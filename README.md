@@ -13,7 +13,7 @@ Capture live network packets and identify basic protocols and traffic types usin
 7. Analyzed the captured packets and identified at least 3 protocols.
 
 ## Files in this Repo
-- `capture-sample.pcap` → Sample packet capture (replace with your own).
+- `capturesample.pcapng` → Sample packet capture .
 - `REPORT.md` → Summary of analysis and findings.
 - `README.md` → This file (instructions and documentation).
 
